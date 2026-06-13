@@ -1,0 +1,19 @@
+def registro_mascota():
+    print("\n---Registro de mascotas---")
+    nombre= input("ingrese el nombre de la mascota: ")
+    especie=input("ingrese la especie: ")
+    edad=input("ingrese la edad: ")
+    return nombre, especie, edad 
+
+def mostrar_mascota(nombre, especie, edad):
+    print("\n---Informacion de la mascota---")
+
+    print("Nombre: ", nombre)
+    print("Especie: ", especie)
+    print("Edad: ", edad )
+
+
+nombre, especie, edad= registro_mascota()
+mostrar_mascota(nombre, especie, edad)
+
+
